@@ -41,8 +41,8 @@ export const socials = {
   },
   github: {
     label: 'GitHub',
-    handle: 'harshwardhan2007-cmyk',
-    url: 'https://github.com/harshwardhan2007-cmyk',
+    handle: 'harshwardhansathe2007-cmyk',
+    url: 'https://github.com/harshwardhansathe2007-cmyk',
     cta: 'Explore GitHub',
     blurb: 'Repositories, experiments and code from my coursework and personal projects.',
   },
