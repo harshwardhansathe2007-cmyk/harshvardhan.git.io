@@ -24,7 +24,8 @@ export const profile = {
     'Computer Engineering student and developer focused on building practical web experiences, exploring modern technologies, and solving real-world problems.',
   location: 'Pune, Maharashtra, India',
   locationShort: 'Pune, India',
-  photo: null, // e.g. '/profile.jpg'
+  photo: '/profile.jpg',
+  photoWebp: '/profile.webp', // optional smaller version, used when the browser supports it
   resume: null, // e.g. '/Harshvardhan-Sathe-Resume.pdf'
   email: null, // e.g. 'you@example.com'
 };

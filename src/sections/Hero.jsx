@@ -12,14 +12,18 @@ const fade = (delay) => ({
 function Portrait() {
   if (profile.photo) {
     return (
-      <img
-        src={profile.photo}
-        alt={`Portrait of ${profile.name}`}
-        className="portrait__img"
-        width="320"
-        height="380"
-        fetchpriority="high"
-      />
+      <picture>
+        {profile.photoWebp && <source srcSet={profile.photoWebp} type="image/webp" />}
+        <img
+          src={profile.photo}
+          alt={`Portrait of ${profile.name}`}
+          className="portrait__img"
+          width="460"
+          height="460"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </picture>
     );
   }
   return (
